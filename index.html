@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whack a Mole</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="screen">
+      <div class="row">
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+      </div>
+      <div class="row">
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+      </div>
+      <div class="row">
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+      </div>
+      <div class="row">
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+        <div class="hole"><div class="mole"></div></div>
+      </div>
+    </div>
+
+    <div class="otherStuff">
+      <div class="S">SCORE:</div>
+      <div class="score" id="score">0</div>
+      <div class="T">TIME: </div>
+      <div class="timer" id="timer"> 30</div>
+    </div>
+
+
+    <div class="gameOver" id="gameOverScreen">
+  <div class="final-score-text">Your Score: <span id="finalScore">0</span></div>
+  <button class="playAgain" onclick="restartGame()">Play Again</button>
+</div>
+
+
+    <script src="./script.js"></script>
+  </body>
+</html>
